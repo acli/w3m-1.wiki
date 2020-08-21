@@ -9,5 +9,11 @@ Modifying TagMAP in html.c is not enough;
 you need to also modify MyHashItem in tagtable.tab
 (*not* tagtable.c, which is a generated file),
 plus file.c,
-plus table.c.
+plus possibly table.c.
 
+## Delete tag
+>*This is a work in progress.*
+
+file.c case HTML_DEL.
+
+Investigate using U+0338
