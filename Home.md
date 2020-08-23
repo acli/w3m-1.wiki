@@ -11,7 +11,7 @@ you need to also modify MyHashItem in tagtable.tab
 plus file.c,
 plus possibly table.c.
 
-## Delete tag
+## DEL tag
 >*This is a work in progress.*
 
 file.c case HTML_DEL.
