@@ -22,4 +22,6 @@ Investigate using U+0338
 How this is done needs to be worked out because it’s not recognizing <!doctype> which *is* an actual tag in HTML5.
 
 Investigating:
-HTMLlineproc2body (in file.c)
+- HTMLlineproc2body (in file.c)
+- loadGeneralFile → loadHTMLBuffer → loadHTMLstream → HTMLlineproc2 → HTMLlineproc2body
+- proc_again: label
