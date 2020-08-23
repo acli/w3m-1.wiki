@@ -36,3 +36,8 @@ The big picture:
 - proc_again: label
 - HTMLlineproc0 ← loadHTMLstream
 
+## Named entities
+
+- w3m calls them “& escapes”
+- handled in getescapecmd() in indep.c
+- internal (?) function in getescapechar() in indep.c
