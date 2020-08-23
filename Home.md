@@ -17,3 +17,9 @@ plus possibly table.c.
 file.c case HTML_DEL.
 
 Investigate using U+0338
+
+## Tag scanning
+How this is done needs to be worked out because it’s not recognizing <!doctype> which *is* an actual tag in HTML5.
+
+Investigating:
+HTMLlineproc2body (in file.c)
