@@ -12,20 +12,27 @@ plus file.c,
 plus possibly table.c.
 
 ## DEL tag
->*This is a work in progress.*
-
 file.c case HTML_DEL.
 
 Investigate using U+0338
 
-## Tag scanning
-How this is done needs to be worked out because it’s not recognizing <!doctype> which *is* an actual tag in HTML5.
+This is sort of like the problem with the Q tag:
+by the time we reach HTMLtagproc1() ie the expected place to do these things,
+we have absolutely no idea what the character set is.
 
-Investigating:
+In theory we have DocumentCharset but it seems to be set to WC_CES_UTF_8 even when we declare `<meta charset=us-ascii>`.
+Also, if we actually insert UTF-8 it comes out as ??
+
+## Tag scanning
+- tokenizer internal FSM: next_status() in etc.c, with states defined in fm.h (R_ST_* constants)
+- tokenizer public API: read_token(), next_token() in etc.c
+- pay attention to the FSM because if the FSM doesn’t recognize a tag (e.g., SGML entity) it gets blanked out
+- ! (in SGML entities) gets dropped out somewhere (don’t know where)
+
+The big picture:
+- HTMLlineproc0 claims it’s “first pass”
 - HTMLlineproc2body (in file.c)
 - loadGeneralFile → loadHTMLBuffer → loadHTMLstream → HTMLlineproc2 → HTMLlineproc2body
 - proc_again: label
-- looks like by the time it gets to HTMLlineproc2body() the <!doctype> tag is already gone
-- HTMLlineproc0 claims it’s “first pass”
-- even HTMLlineproc0 isn’t seeing the <!doctype>. something is wrong
 - HTMLlineproc0 ← loadHTMLstream
+
