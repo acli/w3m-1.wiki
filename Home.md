@@ -25,3 +25,4 @@ Investigating:
 - HTMLlineproc2body (in file.c)
 - loadGeneralFile → loadHTMLBuffer → loadHTMLstream → HTMLlineproc2 → HTMLlineproc2body
 - proc_again: label
+- looks like by the time it gets to HTMLlineproc2body() the <!doctype> tag is already gone
