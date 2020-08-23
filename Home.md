@@ -28,3 +28,4 @@ Investigating:
 - looks like by the time it gets to HTMLlineproc2body() the <!doctype> tag is already gone
 - HTMLlineproc0 claims it’s “first pass”
 - even HTMLlineproc0 isn’t seeing the <!doctype>. something is wrong
+- HTMLlineproc0 ← loadHTMLstream
