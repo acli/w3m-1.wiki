@@ -45,4 +45,4 @@ The big picture:
 
 ## Interactive content
 
-- see [definition on W3C draft](https://www.w3.org/html/wg/spec/association-of-controls-and-forms.html#attr-fs-formaction)
+- see [definition on W3C draft](https://www.w3.org/html/wg/spec/content-models.html#interactive-content)
