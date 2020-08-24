@@ -41,3 +41,4 @@ The big picture:
 - w3m calls them “& escapes”
 - handled in getescapecmd() in indep.c
 - internal (?) function in getescapechar() in indep.c
+- once getescasecmd() have a Unicode code point, it calls conv_entity() in entity.c so that function is significant
