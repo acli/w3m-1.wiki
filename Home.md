@@ -42,3 +42,7 @@ The big picture:
 - handled in getescapecmd() in indep.c
 - internal (?) function in getescapechar() in indep.c
 - once getescasecmd() have a Unicode code point, it calls conv_entity() in entity.c so that function is significant
+
+## Interactive content
+
+- see [definition on W3C draft](https://www.w3.org/html/wg/spec/association-of-controls-and-forms.html#attr-fs-formaction)
