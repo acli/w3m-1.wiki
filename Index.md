@@ -1,7 +1,7 @@
 ## E
 - entities,
   - code entities. _See_ tags, irregular
-  - named entities, [getescapecmd()](indep.c#getescapecmd), [getescapechar()](indep.c#getescapechar), [conv_entity()](entity.c#conv_entity)
+  - named entities, **[entity.tab](entity.tab)**, [getescapecmd()](indep.c#getescapecmd), [getescapechar()](indep.c#getescapechar), [conv_entity()](entity.c#conv_entity)
 
 ## T
 
